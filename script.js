@@ -88,6 +88,22 @@ form.addEventListener('submit', function(e){
         alert('Adicione a cidade para enviar');
         valido = false;
     }
-    
 
+    if (valido){
+
+        let resultado = document.getElementById('resultado');
+
+        resultado.innerHTML = `
+
+        Dados enviados: <br>
+        Nome: ${nome} <br>
+        Email: ${email} <br>
+        Idade: ${idade} <br>
+        Tipo Sanguineo: ${tipoSanguineo} <br>
+        Telefone: ${telefone} <br>
+        Cidade: ${cidade} <br>
+        Estado: ${estado} <br>
+        `;
+        form.reset();
+    }
 })
