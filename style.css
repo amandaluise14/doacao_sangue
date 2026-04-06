@@ -1,0 +1,77 @@
+body {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url(assets/image/medicina.jfif);
+    color: #ffffff;
+}
+
+.container {
+    width: 50%;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    background-color: #0075b9;;
+}
+
+#navbar{
+    text-align: center;
+    padding: 15px;
+    background-color:#0179c9;
+    color:#ffffff;
+    border-radius: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+select{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px; 
+    cursor: pointer;
+}
+
+textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    cursor: text;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+input[type="radio"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #96d0ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.resultado {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+#pet {
+    right: 0px;
+    bottom: 0px;
+    position: fixed;
+}

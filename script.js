@@ -1,10 +1,11 @@
 let form = document.getElementById('formulario');
 
+let dados = [];
+
 form.addEventListener('submit', function(e){
 
     e.preventDefault();
 
-    let dados = [];
     let valido = true;
 
     let nome = document.getElementById('nome').value;
@@ -89,21 +90,23 @@ form.addEventListener('submit', function(e){
         valido = false;
     }
 
-    if (valido){
+    if(valido){
 
-        let resultado = document.getElementById('resultado');
+        let usuario = {
+            nome: nome,
+            email: email,
+            idade: idade,
+            peso: peso,
+            tipoSanguineo: tipoSanguineo,
+            telefone: telefone,
+            cidade: cidade,
+            estado: estado
+        };
 
-        resultado.innerHTML = `
-
-        Dados enviados: <br>
-        Nome: ${nome} <br>
-        Email: ${email} <br>
-        Idade: ${idade} <br>
-        Tipo Sanguineo: ${tipoSanguineo} <br>
-        Telefone: ${telefone} <br>
-        Cidade: ${cidade} <br>
-        Estado: ${estado} <br>
-        `;
+        dados.push(usuario);
+        console.log(dados); 
+        alert('Formulário enviado com sucesso!');
         form.reset();
     }
+
 })
